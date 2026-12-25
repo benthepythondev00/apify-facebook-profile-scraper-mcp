@@ -1,0 +1,35 @@
+{
+  "name": "apify-facebook-profile-scraper-mcp",
+  "version": "1.0.0",
+  "description": "MIT-licensed zero-dependency Node.js and Python MCP stdio server for Facebook Profile & Page Scraper: Email, Phone, Followers on Apify.",
+  "license": "MIT",
+  "type": "module",
+  "main": "src/server.mjs",
+  "bin": {
+    "apify-facebook-profile-scraper-mcp": "src/server.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test tests/test_wrapper.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/benthepythondev00/apify-facebook-profile-scraper-mcp.git"
+  },
+  "homepage": "https://apify.com/benthepythondev/facebook-profile-scraper",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "facebook",
+    "facebook-scraper",
+    "facebook-pages",
+    "lead-enrichment",
+    "apify",
+    "claude",
+    "cursor",
+    "ai-agents"
+  ]
+}

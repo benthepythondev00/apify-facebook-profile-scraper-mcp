@@ -1,0 +1,17 @@
+# Facebook Profile & Page Scraper MCP Wrapper Kit for Apify (MIT)
+
+> Zero-dependency Node.js and Python MCP stdio server plus Hosted Apify MCP configs for Facebook Profile & Page Scraper: Email, Phone, Followers on Apify.
+
+## Primary Links
+- [Apify Actor](https://apify.com/benthepythondev/facebook-profile-scraper): Live store page, input schema, and pay-per-event pricing
+- [Hosted Apify MCP](https://mcp.apify.com/?actors=benthepythondev/facebook-profile-scraper): Streamable HTTP endpoint (tool `benthepythondev--facebook-profile-scraper`)
+- [GitHub Repository](https://github.com/benthepythondev00/apify-facebook-profile-scraper-mcp): MIT source code, client configs, and tests
+- [Companion n8n & Make Templates](https://github.com/benthepythondev00/apify-facebook-profile-scraper-n8n-make-templates): Ready-to-import workflow templates
+
+## Key Facts
+- Actor ID: `19ZzY3r1jOD4w2Wa0` (`benthepythondev/facebook-profile-scraper`)
+- Usage: 49 total users, 21 users in last 30 days, 2,121 total runs, 99.7% 30-day success rate (checked 2026-12-25)
+- Billing model: Pay per Event, one charge per saved public profile or Page; private, missing, or duplicate profiles are not saved and cost $0
+- Pricing (checked 2026-12-25): $0.0045/profile ($4.50 per 1,000) on Free, $0.0042 Bronze, $0.0039 Silver, $0.0036 Gold+; Actor Start $0.005 Free to $0.00425 Gold+
+- Tools: `get_facebook_profiles`, `extract_facebook_page_contacts`, `analyze_facebook_audience`, `screen_facebook_leads`
+- Live sample verification: Apify run `CFTFAhkrUNFbidmn4` (dataset `hjxjfkGQHWptpuUJq`, 2026-12-25, `zuck`, `NASA`, and `Millyscommunitycafe`)

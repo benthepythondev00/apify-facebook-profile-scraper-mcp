@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "apify-facebook-profile-scraper": {
+      "command": "node",
+      "args": [
+        "/ABSOLUTE/PATH/TO/apify-facebook-profile-scraper-mcp/src/server.mjs"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}

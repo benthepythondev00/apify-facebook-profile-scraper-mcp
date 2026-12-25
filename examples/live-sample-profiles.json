@@ -1,0 +1,214 @@
+[
+  {
+    "profileId": "4",
+    "pageId": "111895498378878",
+    "url": "https://www.facebook.com/zuck",
+    "sourceUrl": "https://www.facebook.com/zuck",
+    "username": "zuck",
+    "name": "Mark Zuckerberg",
+    "profileType": "profile",
+    "accountType": "Profile \u00b7 Public figure",
+    "category": "Public figure",
+    "verified": true,
+    "bio": "Bringing the world closer together.",
+    "followers": 122242311,
+    "following": null,
+    "talkingAbout": 3111847,
+    "wereHere": null,
+    "work": [
+      "Founder and CEO at Meta",
+      "Works at Biohub"
+    ],
+    "education": [
+      "Studied Computer Science and Psychology at Harvard University"
+    ],
+    "currentCity": "Palo Alto, California",
+    "hometown": "Dobbs Ferry, New York",
+    "joined": null,
+    "email": null,
+    "phone": null,
+    "address": null,
+    "externalLinks": [],
+    "intro": [
+      {
+        "type": "category",
+        "text": "Profile \u00b7 Public figure",
+        "url": null
+      },
+      {
+        "type": "work",
+        "text": "Founder and CEO at Meta",
+        "url": "https://www.facebook.com/Meta"
+      },
+      {
+        "type": "work",
+        "text": "Works at Biohub",
+        "url": "https://www.facebook.com/biohub"
+      },
+      {
+        "type": "education",
+        "text": "Studied Computer Science and Psychology at Harvard University",
+        "url": "https://www.facebook.com/Harvard"
+      },
+      {
+        "type": "current_city",
+        "text": "Lives in Palo Alto, California",
+        "url": "https://www.facebook.com/Palo-Alto-California-104022926303756/"
+      },
+      {
+        "type": "hometown",
+        "text": "From Dobbs Ferry, New York",
+        "url": "https://www.facebook.com/Dobbs-Ferry-New-York-105506396148790/"
+      }
+    ],
+    "profilePictureUrl": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-1/824997889_10117988912521901_6461829225333448476_n.jpg?stp=c365.27.1364.1364a_dst-jpg_tt6&cstp=mx1364x1364&ctp=s480x480&_nc_cat=1&ccb=1-7&_nc_sid=1d2534&_nc_ohc=WY1rH7pPtWoQ7kNvwE5wx-S&_nc_oc=AdoBh4zkWM8j6wUjYzz9OO-P7DeYOq7ALeeY4ZNrIrG6_AykgLKCFKf8JbsZnHMOgyU&_nc_zt=24&_nc_ht=scontent-iad6-1.xx&_nc_gid=1_ZLXvcj9NpRt9CpQes29A&_nc_ss=7b389&oh=00_AQUGi6QeWwX6agHBbQwa1fBKWLX2QpKukdtWIDjouWWHlA&oe=6B34267F",
+    "coverPhotoUrl": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.99422-6/825353060_1566336141376809_3579307936815964564_n.png?stp=dst-jpg_tt6&cstp=mx3366x1246&ctp=p720x720&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=NdxtWZDXomIQ7kNvwGnunEz&_nc_oc=Adojv9Kw2AvugqhHYpie79pSt_G3-DsIaKv7r4cFXjJlBM_byg4-knsNtaBUdNB9TD0&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=1_ZLXvcj9NpRt9CpQes29A&_nc_ss=7b389&oh=00_AQV4raYRp9TC9AIa6QBikBzllJa1JsTLwwOxCYI9JWlCXQ&oe=6B3406BB",
+    "postsVisible": true,
+    "latestPostAt": "2026-12-17T19:58:18+00:00",
+    "latestPostUrl": "https://www.facebook.com/zuck/posts/pfbid025Rmjgd9MaM7H3TbLndSEQghkYwVGqeo6GeJ27nuG1hfP87HncB5FfbZd9WqH4m14l",
+    "scrapedAt": "2026-12-25T09:53:36.650076+00:00"
+  },
+  {
+    "profileId": "100044561550831",
+    "pageId": "54971236771",
+    "url": "https://www.facebook.com/NASA",
+    "sourceUrl": "https://www.facebook.com/NASA",
+    "username": "NASA",
+    "name": "NASA - National Aeronautics and Space Administration",
+    "profileType": "page",
+    "accountType": "Page \u00b7 Government organization",
+    "category": "Government organization",
+    "verified": true,
+    "bio": "Explore the universe and discover our home planet. \nThere's space for everybody. \u2728",
+    "followers": 28727288,
+    "following": 52,
+    "talkingAbout": 74415,
+    "wereHere": null,
+    "work": [],
+    "education": [],
+    "currentCity": null,
+    "hometown": null,
+    "joined": null,
+    "email": "public-inquiries@hq.nasa.gov",
+    "phone": null,
+    "address": null,
+    "externalLinks": [
+      "https://www.nasa.gov/nasa-app/",
+      "https://www.nasa.gov/"
+    ],
+    "intro": [
+      {
+        "type": "category",
+        "text": "Page \u00b7 Government organization",
+        "url": null
+      },
+      {
+        "type": "responsible",
+        "text": "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION",
+        "url": null
+      },
+      {
+        "type": "email",
+        "text": "public-inquiries@hq.nasa.gov",
+        "url": null
+      },
+      {
+        "type": "website",
+        "text": "nasa.gov/nasa-app",
+        "url": "https://www.nasa.gov/nasa-app/"
+      },
+      {
+        "type": "website",
+        "text": "nasa.gov",
+        "url": "https://www.nasa.gov/"
+      }
+    ],
+    "profilePictureUrl": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-1/243095782_416661036495945_3843362260429099279_n.png?stp=dst-png&cstp=mx800x800&ctp=s480x480&_nc_cat=1&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=eMApc5mohroQ7kNvwGDa0Qd&_nc_oc=Adp5LEliyL5sWmjuuLgGKxZMZ-JA7H70ERrms8cLw8U86GuJ1N19SX0_jD3hfHh3x9A&_nc_zt=24&_nc_ht=scontent-atl3-2.xx&_nc_gid=OIzkYhqQI6_XbljcPya46A&_nc_ss=7b389&oh=00_AQU-GHg0SEatWUOGeg02JFGdOgKAGdohcUhg4D-PwRysvA&oe=6B342455",
+    "coverPhotoUrl": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.99422-6/932091840_1945406129963075_7972917374333365418_n.png?stp=dst-jpg_tt6&cstp=mx2000x1414&ctp=s2000x1414&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=UlqRI8vmMoAQ7kNvwHkT6Q2&_nc_oc=AdoeQpha3OsoFQSA1wQmx3p979Nb7i4fQeNOfJmWWDTafcOM0YhcsMIfr9FArIy_pdk&_nc_zt=14&_nc_ht=scontent-atl3-1.xx&_nc_gid=OIzkYhqQI6_XbljcPya46A&_nc_ss=7b389&oh=00_AQV-xPfdDhnyBVVumb0Nz9bAyHDmy7COr7iTBKOF98GJ5w&oe=6B33FCD0",
+    "postsVisible": true,
+    "latestPostAt": "2026-12-24T22:00:00+00:00",
+    "latestPostUrl": "https://www.facebook.com/NASA/posts/pfbid036jzwQs3t9QkQGoYE3oYeznsPMLFrkJrjgJcBeVfctq4tiSCNnEh6QW2VyaBfHQDRl",
+    "scrapedAt": "2026-12-25T09:53:36.650076+00:00"
+  },
+  {
+    "profileId": "100055273847808",
+    "pageId": "1768888423385232",
+    "url": "https://www.facebook.com/Millyscommunitycafe",
+    "sourceUrl": "https://www.facebook.com/Millyscommunitycafe",
+    "username": "Millyscommunitycafe",
+    "name": "Milly's",
+    "profileType": "page",
+    "accountType": "Page \u00b7 Coffee shop",
+    "category": "Coffee shop",
+    "verified": false,
+    "bio": "Aurora coffee shop offering locally roasted coffee, fresh house made coffee syrups and food options.",
+    "followers": 1885,
+    "following": 28,
+    "talkingAbout": 28,
+    "wereHere": 878,
+    "work": [],
+    "education": [],
+    "currentCity": null,
+    "hometown": null,
+    "joined": null,
+    "email": "smiller@millyscommunitycafe.com",
+    "phone": "(720) 830-5166",
+    "address": "15600 E. Alameda Parkway, Aurora, CO, United States, Colorado",
+    "externalLinks": [
+      "http://www.millyscommunitycafe.com/"
+    ],
+    "intro": [
+      {
+        "type": "category",
+        "text": "Page \u00b7 Coffee shop",
+        "url": null
+      },
+      {
+        "type": "address",
+        "text": "15600 E. Alameda Parkway, Aurora, CO, United States, Colorado",
+        "url": "https://maps.google.com/maps?q=39.70644710%2C-104.80375099%2815600+E.+Alameda+Parkway%2C+Aurora%2C+CO%2C+United+States%2C+Colorado%29&hl=en"
+      },
+      {
+        "type": "phone",
+        "text": "(720) 830-5166",
+        "url": null
+      },
+      {
+        "type": "email",
+        "text": "smiller@millyscommunitycafe.com",
+        "url": null
+      },
+      {
+        "type": "website",
+        "text": "millyscommunitycafe.com",
+        "url": "http://www.millyscommunitycafe.com/"
+      },
+      {
+        "type": "hours",
+        "text": "Closed now",
+        "url": null
+      },
+      {
+        "type": "services",
+        "text": "Dine-in \u00b7 Outdoor seating \u00b7 In-store pickup",
+        "url": null
+      },
+      {
+        "type": "price_range",
+        "text": "Price range \u00b7 $",
+        "url": null
+      },
+      {
+        "type": "rating",
+        "text": "100% recommend (43 reviews)",
+        "url": "https://www.facebook.com/Millyscommunitycafe/reviews"
+      }
+    ],
+    "profilePictureUrl": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.30808-1/304398584_583803076805482_4287750249210419106_n.jpg?stp=dst-jpg_tt6&cstp=mx744x744&ctp=s480x480&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=hXndWt2ul9wQ7kNvwE7sxmp&_nc_oc=AdoFxTji11nDS-GETCaLEd_-6vhHw3VYnaGK9H36FI1ztrsvCZp-lM_upabLGml5hVs&_nc_zt=24&_nc_ht=scontent-lax3-1.xx&_nc_gid=KgDxyHwJrBiuka_PUWDaTA&_nc_ss=7b389&oh=00_AQUmXwZMXVSRQzQCYxpJ9_KOvJqgqnVvl0JXVwMvSmPM0w&oe=6B341C50",
+    "coverPhotoUrl": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.30808-6/492493132_1299298825255900_642350477238433680_n.jpg?stp=cp6_dst-jpg_tt6&cstp=mx1536x2048&ctp=s1536x2048&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=ceZc_Nk7E2MQ7kNvwHYddDk&_nc_oc=AdoTXB9UnbNQqxZrGXrM081O59TRLAVSpz2jN061nBNAXaEUra1d3yjTPJzdFfB_taM&_nc_zt=23&_nc_ht=scontent-lax3-1.xx&_nc_gid=KgDxyHwJrBiuka_PUWDaTA&_nc_ss=7b389&oh=00_AQWLGaOVtgyO3_Ondv7jLFstSvQNGu23SjHrkMPWZ8sZ9Q&oe=6B34243D",
+    "postsVisible": true,
+    "latestPostAt": "2026-12-24T00:13:02+00:00",
+    "latestPostUrl": "https://www.facebook.com/Millyscommunitycafe/posts/pfbid03v5UCLdbN5TJd2svaMjcWgE78Eaing9oXo1fkQz65cCB3oyEzG9BXP51FgcfmzJpl",
+    "scrapedAt": "2026-12-25T09:53:36.650076+00:00"
+  }
+]
